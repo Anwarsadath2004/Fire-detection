@@ -3,7 +3,7 @@ import cv2
 import time
 
 # -------- Settings --------
-MODEL_PATH = r"C:\Users\anwar sadath\Coding programs\python codes\fire\best.pt"     # YOLO model path
+MODEL_PATH = best.pt    # YOLO model path
 SOURCE = 0                  # 0 = default webcam
 CONF_THRESHOLD = 0.6        # Confidence threshold
 IOU = 0.45
