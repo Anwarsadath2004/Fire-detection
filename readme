@@ -1,1 +1,174 @@
-Readme
+# 🔥 Fire Detection System using YOLOv8
+
+A real-time fire detection system developed using **YOLOv8** and **OpenCV**. The system captures live video from a webcam, detects fire using a trained YOLOv8 model, draws bounding boxes around detected fire, and displays the detection confidence in real time.
+
+---
+
+## 📌 Features
+
+- Real-time fire detection using YOLOv8
+- Live webcam video processing
+- Displays bounding boxes around detected fire
+- Shows confidence score for each detection
+- Prints fire detection status in the terminal
+- Simple and lightweight implementation using Python
+
+---
+
+## 📷 Sample Output
+
+- Detects fire from a live webcam feed.
+- Displays a red bounding box around detected fire.
+- Shows confidence score above the detected region.
+- Terminal output:
+  ```
+  🔥 FIRE DETECTED!
+  ```
+  or
+  ```
+  No fire detected
+  ```
+
+---
+
+## 🛠 Hardware Requirements
+
+- Webcam (USB or Laptop Camera)
+- Windows/Linux PC
+
+---
+
+## 💻 Software Requirements
+
+- Python 3.9 or later
+- OpenCV
+- Ultralytics YOLOv8
+- PyTorch
+
+---
+
+## 📦 Required Libraries
+
+Install the required packages:
+
+```bash
+pip install ultralytics opencv-python torch torchvision
+```
+
+---
+
+## 📂 Project Structure
+
+```
+Fire-Detection-YOLOv8/
+│
+├── best.pt               # Trained YOLOv8 model
+├── fire_detection.py     # Main Python script
+├── README.md
+└── requirements.txt
+```
+
+---
+
+## ▶️ How to Run
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/yourusername/Fire-Detection-YOLOv8.git
+```
+
+2. Move into the project folder
+
+```bash
+cd Fire-Detection-YOLOv8
+```
+
+3. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+4. Place your trained model (`best.pt`) inside the project folder.
+
+5. Run the project
+
+```bash
+python fire_detection.py
+```
+
+---
+
+## ⚙️ Configuration
+
+You can modify these settings in the Python script.
+
+```python
+MODEL_PATH = "best.pt"
+SOURCE = 0
+CONF_THRESHOLD = 0.6
+IOU = 0.45
+PRINT_DELAY = 2.5
+FRAME_DELAY = 0.8
+```
+
+| Parameter | Description |
+|----------|-------------|
+| MODEL_PATH | Path to trained YOLOv8 model |
+| SOURCE | Camera index (0 = default webcam) |
+| CONF_THRESHOLD | Minimum confidence for detection |
+| IOU | IoU threshold for Non-Maximum Suppression |
+| PRINT_DELAY | Delay between terminal status messages |
+| FRAME_DELAY | Delay between processing frames |
+
+---
+
+## 📖 How It Works
+
+1. Loads the trained YOLOv8 model.
+2. Opens the webcam.
+3. Captures video frames continuously.
+4. Runs YOLOv8 inference on each frame.
+5. Detects fire objects above the confidence threshold.
+6. Draws bounding boxes and confidence scores.
+7. Displays the detection result in real time.
+8. Prints fire status to the terminal.
+
+---
+
+## 🎯 Applications
+
+- Forest fire monitoring
+- Industrial safety systems
+- Smart buildings
+- Fire surveillance
+- Early fire warning systems
+
+---
+
+## 📈 Future Improvements
+
+- Alarm/Buzzer activation
+- Email/SMS notifications
+- Telegram alerts
+- Raspberry Pi deployment
+- Live CCTV integration
+- Fire severity estimation
+- Cloud dashboard support
+
+---
+
+## 👨‍💻 Technologies Used
+
+- Python
+- YOLOv8
+- OpenCV
+- PyTorch
+- Ultralytics
+
+---
+
+## 📄 License
+
+This project is intended for educational and research purposes.
